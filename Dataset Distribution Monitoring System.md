@@ -52,7 +52,7 @@ We have structured the library to detect three distinct types of drift.
 
 ### 🔗 Ready to protect your models?
 
-[![Get Library](https://img.shields.io/badge/📉_GET_LIBRARY-1A2A6C?style=for-the-badge&logoColor=white)](https://share.google/r0t3Cfhp3kCyBbSB6)
+[![Get Library](https://img.shields.io/badge/📉_GET_LIBRARY-1A2A6C?style=for-the-badge&logoColor=white)](https://share.google/bhB5p63Xsb6VW9X6T)
 
 </div>
 
@@ -81,7 +81,7 @@ Once the script runs, it will output a detailed report. It will show you the dri
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-00C9FF?style=for-the-badge&logoColor=black)](https://share.google/r0t3Cfhp3kCyBbSB6)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-00C9FF?style=for-the-badge&logoColor=black)](https://share.google/bhB5p63Xsb6VW9X6T)
 
 </div>
 
@@ -144,7 +144,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start detecting drift today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FF5252?style=for-the-badge&logoColor=white)](https://share.google/r0t3Cfhp3kCyBbSB6)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FF5252?style=for-the-badge&logoColor=white)](https://share.google/bhB5p63Xsb6VW9X6T)
 
 <sub>Crafted with precision and ❤️ by the Dataset Shift Detector community</sub>
 
